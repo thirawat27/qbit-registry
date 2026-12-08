@@ -1,0 +1,2 @@
+# released from the QBNex repository
+thirawat27/QBNex
