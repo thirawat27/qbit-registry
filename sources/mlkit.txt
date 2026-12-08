@@ -1,0 +1,2 @@
+# machine learning for QBNex: tensors, neural networks, ONNX, vision, language models
+thirawat27/mlkit
