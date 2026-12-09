@@ -1,2 +1,2 @@
-dataframe	0.1.0	Tables of named columns (numbers or text), like a pandas DataFrame: CSV files, filters, sorting, groupby, merge, missing values
+dataframe	0.1.1	Tables of named columns (numbers or text), like a pandas DataFrame: CSV files, filters, sorting, groupby, merge, missing values
 mlkit	0.1.0	Tensors, neural networks, classic machine learning, ONNX, image processing and language models (local and online), with GPU compute
