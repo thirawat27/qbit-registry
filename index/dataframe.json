@@ -1,0 +1,38 @@
+{
+  "name": "dataframe",
+  "description": "Tables of named columns (numbers or text), like a pandas DataFrame: CSV files, filters, sorting, groupby, merge, missing values",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/thirawat27/dataframe",
+  "repository": "https://github.com/thirawat27/dataframe",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.0",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "linux-arm64": {
+          "url": "https://github.com/thirawat27/dataframe/releases/download/v0.1.0/dataframe-0.1.0-linux-arm64.zip",
+          "sha256": "5d5820eed9556a2f25ad84adeef6d38eafe42153e0b977958fab26a7a239f502",
+          "size": 329388
+        },
+        "linux-x64": {
+          "url": "https://github.com/thirawat27/dataframe/releases/download/v0.1.0/dataframe-0.1.0-linux-x64.zip",
+          "sha256": "1634932c03830abe6a2171ea294748dd86a087385396a467690e7ecd60c00ed5",
+          "size": 347577
+        },
+        "macos-arm64": {
+          "url": "https://github.com/thirawat27/dataframe/releases/download/v0.1.0/dataframe-0.1.0-macos-arm64.zip",
+          "sha256": "f1e1dd72fa541dcbe409235c3ddd4a473f64311b24e2511f89adca995b7e0ecd",
+          "size": 308676
+        },
+        "windows-x64": {
+          "url": "https://github.com/thirawat27/dataframe/releases/download/v0.1.0/dataframe-0.1.0-windows-x64.zip",
+          "sha256": "a02e30ade031213fbb8ae486abd6c10c931bb662bce46c821d721b998f6f1b04",
+          "size": 243241
+        }
+      }
+    }
+  ]
+}

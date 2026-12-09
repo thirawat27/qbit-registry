@@ -1,0 +1,38 @@
+{
+  "name": "mlkit",
+  "description": "Tensors, neural networks, classic machine learning, ONNX, image processing and language models (local and online), with GPU compute",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/thirawat27/mlkit",
+  "repository": "https://github.com/thirawat27/mlkit",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.0",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "linux-arm64": {
+          "url": "https://github.com/thirawat27/mlkit/releases/download/v0.1.0/mlkit-0.1.0-linux-arm64.zip",
+          "sha256": "6118b30c29c651cd8e7bcaa459466fe065b76a20adc3c1eda6d5de5357d82473",
+          "size": 4029231
+        },
+        "linux-x64": {
+          "url": "https://github.com/thirawat27/mlkit/releases/download/v0.1.0/mlkit-0.1.0-linux-x64.zip",
+          "sha256": "8adf3a3917be89083260090c0a62e9258ac0262624d583f1e76b793cdc4a5366",
+          "size": 4293558
+        },
+        "macos-arm64": {
+          "url": "https://github.com/thirawat27/mlkit/releases/download/v0.1.0/mlkit-0.1.0-macos-arm64.zip",
+          "sha256": "734241406edc469a414950cc0fe9b4a80eeedf5465cc51dcaa141da10dac0c1c",
+          "size": 3449112
+        },
+        "windows-x64": {
+          "url": "https://github.com/thirawat27/mlkit/releases/download/v0.1.0/mlkit-0.1.0-windows-x64.zip",
+          "sha256": "b6f0efb580f52435a0cb317b19b6429dd0ba80d54b6a9e7cf9e6381cfa7b820d",
+          "size": 4228472
+        }
+      }
+    }
+  ]
+}
