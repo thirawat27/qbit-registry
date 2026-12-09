@@ -32,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      # actions/checkout cannot fetch a SHA-256 repository (this one is), so git does it
+      # git fetches the repository itself (actions/checkout cannot fetch a SHA-256 one)
       - name: Get the repository
         env:
           GH_TOKEN: ${{ github.token }}
@@ -42,22 +42,32 @@ jobs:
           git fetch -q origin "+refs/heads/main:refs/remotes/origin/main"
           git checkout -q -B main origin/main
 
+      # the zip is used only when the release's checksum list is signed by the QBNex
+      # release key and gives the zip's SHA-256 (scripts/get-release.sh)
       - name: Get qbit
         id: qbit
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p "$RUNNER_TEMP/qbit"
+          d="$RUNNER_TEMP/qbit"
+          code=0
+          bash .github/scripts/get-release.sh "$QBIT_REPO" "$d" 'qbit-*-linux-x64.zip' || code=$?
           # the QBNex releases carry qbit from the one after 2.2.0 on; until then there is nothing to do
-          if ! gh release download --repo "$QBIT_REPO" --pattern 'qbit-*-linux-x64.zip' --dir "$RUNNER_TEMP/qbit"; then
+          if [ "$code" = "3" ]; then
             echo "::notice::The newest release of $QBIT_REPO has no qbit yet; the index is left as it is."
             echo "ready=0" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          [ "$code" = "0" ] || exit 1
+          zips=("$d"/qbit-*-linux-x64.zip)
+          if [ "${#zips[@]}" -ne 1 ]; then
+            echo "::error::The newest $QBIT_REPO release needs one qbit-*-linux-x64.zip"
+            exit 1
+          fi
+          unzip -q "${zips[0]}" -d "$d"
+          chmod +x "$d/qbit"
+          echo "$d" >> "$GITHUB_PATH"
           echo "ready=1" >> "$GITHUB_OUTPUT"
-          unzip -q "$RUNNER_TEMP"/qbit/qbit-*-linux-x64.zip -d "$RUNNER_TEMP/qbit"
-          chmod +x "$RUNNER_TEMP/qbit/qbit"
-          echo "$RUNNER_TEMP/qbit" >> "$GITHUB_PATH"
 
       - name: Refresh the index
         id: refresh
