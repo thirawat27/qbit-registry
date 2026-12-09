@@ -35,7 +35,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BASE: ${{ github.base_ref }}
         run: |
-          git init -q --object-format=sha256 .
+          git init -q .
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git fetch -q origin "+${GITHUB_REF}:refs/remotes/origin/pr" "+refs/heads/${BASE}:refs/remotes/origin/base"
           git checkout -q origin/pr
@@ -137,7 +137,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git init -q --object-format=sha256 .
+          git init -q .
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git fetch -q origin "+${GITHUB_REF}:refs/remotes/origin/pr"
           git checkout -q origin/pr
