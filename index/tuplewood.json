@@ -1,0 +1,38 @@
+{
+  "name": "tuplewood",
+  "description": "SQL databases in one file, with SQLite: tables, queries with values filled in safely, transactions and backups",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/tuplewood",
+  "repository": "https://github.com/thirawat27/tuplewood",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "linux-arm64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v0.1.0/tuplewood-0.1.0-linux-arm64.zip",
+          "sha256": "8fa9b8f90152fc10837d0fa1ef565bd6bd667ec51af4de49f8cf03a74aa9f5d4",
+          "size": 1292332
+        },
+        "linux-x64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v0.1.0/tuplewood-0.1.0-linux-x64.zip",
+          "sha256": "723eeb452de9d45adbc8f758127a40bd56c527bbcd90feccab23a08cf79a314e",
+          "size": 1315674
+        },
+        "macos-arm64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v0.1.0/tuplewood-0.1.0-macos-arm64.zip",
+          "sha256": "dda48925c5b47d69189b729a6e256b9cc7c4c38ce76c9ba85aa1e96d6e2b38b5",
+          "size": 1187141
+        },
+        "windows-x64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v0.1.0/tuplewood-0.1.0-windows-x64.zip",
+          "sha256": "b9ad66d32925ea52e39d41ab218acb1b198a448c60773947c0a5cc3fe595c0dc",
+          "size": 1132727
+        }
+      }
+    }
+  ]
+}

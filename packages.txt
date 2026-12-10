@@ -1,4 +1,5 @@
-arcadebox	0.1.0	2D games as plain BASIC statements: sprites, animation, maps, a camera, keys and game controllers, sounds and saved scores
+arcadebox	0.2.0	2D games as plain BASIC statements: sprites, animation, maps, a camera, keys and game controllers, sounds, songs and saved scores
 dataframe	0.1.2	Tables of named columns (numbers or text), like a pandas DataFrame: CSV files, filters, sorting, groupby, merge, missing values
 formkit	0.1.0	Windows with buttons, text boxes, lists, trees, tables, charts, menus, dialogs and animation, as plain BASIC statements
 mlkit	0.1.1	Tensors, neural networks, classic machine learning, ONNX, image processing and language models (local and online), with GPU compute
+tuplewood	0.1.0	SQL databases in one file, with SQLite: tables, queries with values filled in safely, transactions and backups
