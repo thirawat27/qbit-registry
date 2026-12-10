@@ -1,0 +1,23 @@
+{
+  "name": "formkit",
+  "description": "Windows with buttons, text boxes, lists, trees, tables, charts, menus, dialogs and animation, as plain BASIC statements",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/formkit",
+  "repository": "https://github.com/thirawat27/formkit",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.0",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/formkit/releases/download/v0.1.0/formkit-0.1.0-any.zip",
+          "sha256": "1438d261b2008f9667d19974ed5e8b2b130cff819a4afce3b759c83b9d599943",
+          "size": 65553
+        }
+      }
+    }
+  ]
+}
