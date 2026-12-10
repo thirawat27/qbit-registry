@@ -35,14 +35,8 @@ A program imports a module of the package by name:
 In a project, `qbit init` makes `qbnex.toml`, and `qbit install <name>` then pins the version in
 `qbnex.lock`. `qbit <command> --help` explains each command.
 
-| Package | What |
-| --- | --- |
-| [dataframe](https://github.com/thirawat27/dataframe) | Tables of named columns, like a pandas DataFrame |
-| [formkit](https://github.com/thirawat27/formkit) | Windows with buttons, text boxes, tables, charts, menus, dialogs and animation |
-| [mlkit](https://github.com/thirawat27/mlkit) | Tensors, neural networks, machine learning, ONNX, vision and language models |
-
-[packages.txt](packages.txt) is the complete list, kept by the bot.
-
+[packages.txt](packages.txt) lists every package with its newest version and what it is for.
+The bot keeps it up to date.
 ## Adding a package
 
 1. Make the package with `qbit new <name>` (or `qbit new <name> --native` for a
