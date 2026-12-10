@@ -37,6 +37,7 @@ In a project, `qbit init` makes `qbnex.toml`, and `qbit install <name>` then pin
 
 [packages.txt](packages.txt) lists every package with its newest version and what it is for.
 The bot keeps it up to date.
+
 ## Adding a package
 
 1. Make the package with `qbit new <name>` (or `qbit new <name> --native` for a
