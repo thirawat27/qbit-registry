@@ -1,9 +1,7 @@
 # qbit registry
 
 The package index of [QBNex](https://github.com/thirawat27/QBNex): what
-`qbit install <name>` reads. This folder is the content of the repository
-`thirawat27/qbit-registry`; it is kept in the QBNex repository until it is
-moved there.
+`qbit install <name>` reads.
 
 There is no server. `qbit` reads the files of this repository over
 `raw.githubusercontent.com`, and downloads a package from the GitHub Releases
@@ -14,6 +12,35 @@ sources/<name>.txt    written by package authors: the GitHub repository of the p
 index/<name>.json     written by the bot only: every version, its files and their SHA-256
 packages.txt          written by the bot only: name, newest version, description
 ```
+
+## Using packages
+
+`qbit` comes with QBNex, next to `qb`.
+
+```text
+qbit install dataframe        install a package, and the packages it needs
+qbit search <word>            find a package
+qbit info <name>              its versions, licence and systems
+qbit list                     what is installed
+qbit update [name]            get newer versions
+qbit remove <name>            remove a package
+```
+
+A program imports a module of the package by name:
+
+```basic
+'$IMPORT:'dataframe'
+```
+
+In a project, `qbit init` makes `qbnex.toml`, and `qbit install <name>` then pins the version in
+`qbnex.lock`. `qbit <command> --help` explains each command.
+
+| Package | What |
+| --- | --- |
+| [dataframe](https://github.com/thirawat27/dataframe) | Tables of named columns, like a pandas DataFrame |
+| [mlkit](https://github.com/thirawat27/mlkit) | Tensors, neural networks, machine learning, ONNX, vision and language models |
+
+[packages.txt](packages.txt) is the complete list, kept by the bot.
 
 ## Adding a package
 
