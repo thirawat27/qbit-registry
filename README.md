@@ -38,6 +38,7 @@ In a project, `qbit init` makes `qbnex.toml`, and `qbit install <name>` then pin
 | Package | What |
 | --- | --- |
 | [dataframe](https://github.com/thirawat27/dataframe) | Tables of named columns, like a pandas DataFrame |
+| [formkit](https://github.com/thirawat27/formkit) | Windows with buttons, text boxes, tables, charts, menus, dialogs and animation |
 | [mlkit](https://github.com/thirawat27/mlkit) | Tensors, neural networks, machine learning, ONNX, vision and language models |
 
 [packages.txt](packages.txt) is the complete list, kept by the bot.
