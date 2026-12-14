@@ -1,0 +1,2 @@
+# apps whose screen is a web page and whose logic is BASIC: buttons, inputs, lists and tables that update live
+thirawat27/viewnest
