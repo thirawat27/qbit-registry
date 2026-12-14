@@ -3,8 +3,10 @@ clockwork	0.1.0	Jobs that run on a schedule as plain BASIC statements: intervals
 codemark	0.1.0	QR codes and barcodes as plain BASIC statements: QR (versions 1 to 40, levels L M Q H), EAN-13, EAN-8, UPC-A and Code 128, drawn on screen, as text, or saved as PNG and SVG
 dataframe	0.1.2	Tables of named columns (numbers or text), like a pandas DataFrame: CSV files, filters, sorting, groupby, merge, missing values
 formkit	0.1.0	Windows with buttons, text boxes, lists, trees, tables, charts, menus, dialogs and animation, as plain BASIC statements
+glyphpad	0.1.1	Text-mode programs as plain BASIC statements: menus, buttons, ticks, text boxes, lists, tables, progress bars, dialogs and a status bar, with the keyboard and the mouse
 mlkit	0.1.1	Tensors, neural networks, classic machine learning, ONNX, image processing and language models (local and online), with GPU compute
 qbtest	0.1.0	Unit tests for QBNex programs and packages as plain BASIC statements: checks for numbers, text, files and errors, a summary, exit codes for CI, and TAP output
+siamtext	0.1.0	Thai text and data as plain BASIC functions: baht in words, Buddhist-era dates, Thai ID and tax number checks, PromptPay QR payloads, Thai digits, phone numbers, display width and dictionary order
 tuplewood	0.1.0	SQL databases in one file, with SQLite: tables, queries with values filled in safely, transactions and backups
 viewnest	0.1.0	Apps whose screen is a web page and whose logic is BASIC: buttons, inputs, choices, lists, tables, progress bars and messages that update live in the browser, on top of webnest
 webnest	0.1.0	Web servers and JSON APIs as plain BASIC statements: routes, parameters, forms, cookies, redirects and files of a folder

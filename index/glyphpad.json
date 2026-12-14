@@ -1,0 +1,37 @@
+{
+  "name": "glyphpad",
+  "description": "Text-mode programs as plain BASIC statements: menus, buttons, ticks, text boxes, lists, tables, progress bars, dialogs and a status bar, with the keyboard and the mouse",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/glyphpad",
+  "repository": "https://github.com/thirawat27/glyphpad",
+  "versions": [
+    {
+      "version": "0.1.1",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/glyphpad/releases/download/v0.1.1/glyphpad-0.1.1-any.zip",
+          "sha256": "c4086979397436391b854b349b0d49dc7df340af0a0f276a2d91c073abb3aaa8",
+          "size": 18398
+        }
+      }
+    },
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/glyphpad/releases/download/v0.1.0/glyphpad-0.1.0-any.zip",
+          "sha256": "a4cf43d53113565ff7eb06780ef3d0816680f9527758e73ccbc9854644dd7ea7",
+          "size": 17760
+        }
+      }
+    }
+  ]
+}
