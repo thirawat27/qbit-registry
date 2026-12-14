@@ -1,0 +1,25 @@
+{
+  "name": "linebot",
+  "description": "LINE bots as plain BASIC statements: a webhook on webnest checked with X-Line-Signature, events in a loop, replies, push, multicast and broadcast of text, stickers, images, Flex messages and quick replies, with a record mode for tests",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/linebot.bas",
+  "repository": "https://github.com/thirawat27/linebot.bas",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {
+        "webnest": "^0.2.0"
+      },
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/linebot.bas/releases/download/v0.1.0/linebot-0.1.0-any.zip",
+          "sha256": "b2d96d9088abcd55a9e5ef54e5f7cd6955e8a0fa402656e2f51feeb775582189",
+          "size": 14272
+        }
+      }
+    }
+  ]
+}

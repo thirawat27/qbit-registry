@@ -1,0 +1,23 @@
+{
+  "name": "telegram",
+  "description": "Telegram bots as plain BASIC statements: commands, replies, photos, files, inline buttons and keyboards, button presses, edits and deletes, on the Bot API with long polling and a record mode for tests",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/telegram.bas",
+  "repository": "https://github.com/thirawat27/telegram.bas",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/telegram.bas/releases/download/v0.1.0/telegram-0.1.0-any.zip",
+          "sha256": "6b94e209465f73552aa282182784cc5602cc731ee523666567ac313ae2a0b8f4",
+          "size": 15553
+        }
+      }
+    }
+  ]
+}

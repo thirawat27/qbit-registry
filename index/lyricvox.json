@@ -1,0 +1,23 @@
+{
+  "name": "lyricvox",
+  "description": "A singing voice synthesizer: melodies with Thai or Japanese lyrics sung into WAV files by a formant voice of its own or by a voicebank you record, with a piano roll studio, a script format and project files",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/lyricvox",
+  "repository": "https://github.com/thirawat27/lyricvox",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/lyricvox/releases/download/v0.1.0/lyricvox-0.1.0-any.zip",
+          "sha256": "4fd6ad6d4d9ee4e33526361ed94d18a23885081e75bce84c0db0609f8a132e51",
+          "size": 40491
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "pagecraft",
+  "description": "PDF documents from BASIC: pages, the 14 standard fonts and embedded TrueType fonts with Thai, wrapped and aligned text, shapes, PNG and JPEG pictures, tables, headers and footers with page X of Y, and links",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/pagecraft",
+  "repository": "https://github.com/thirawat27/pagecraft",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/pagecraft/releases/download/v0.1.0/pagecraft-0.1.0-any.zip",
+          "sha256": "cb42a19599f32d2089697bfa94f4fc0b33361479c5a9b726f4549301de0e9a17",
+          "size": 46829
+        }
+      }
+    }
+  ]
+}
