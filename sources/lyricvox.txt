@@ -1,0 +1,2 @@
+# a singing synthesizer for Thai and Japanese lyrics: formant voices, voicebanks, a script format and a piano-roll studio
+thirawat27/lyricvox
