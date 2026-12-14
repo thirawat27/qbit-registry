@@ -1,0 +1,23 @@
+{
+  "name": "webnest",
+  "description": "Web servers and JSON APIs as plain BASIC statements: routes, parameters, forms, cookies, redirects and files of a folder",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/webnest",
+  "repository": "https://github.com/thirawat27/webnest",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/webnest/releases/download/v0.1.0/webnest-0.1.0-any.zip",
+          "sha256": "ee7e8852a3791a50494efd8745dafd56bb632736937141bd1627c7d96c9bffbc",
+          "size": 15400
+        }
+      }
+    }
+  ]
+}

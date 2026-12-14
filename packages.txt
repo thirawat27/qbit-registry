@@ -2,4 +2,6 @@ arcadebox	0.2.0	2D games as plain BASIC statements: sprites, animation, maps, a 
 dataframe	0.1.2	Tables of named columns (numbers or text), like a pandas DataFrame: CSV files, filters, sorting, groupby, merge, missing values
 formkit	0.1.0	Windows with buttons, text boxes, lists, trees, tables, charts, menus, dialogs and animation, as plain BASIC statements
 mlkit	0.1.1	Tensors, neural networks, classic machine learning, ONNX, image processing and language models (local and online), with GPU compute
+qbtest	0.1.0	Unit tests for QBNex programs and packages as plain BASIC statements: checks for numbers, text, files and errors, a summary, exit codes for CI, and TAP output
 tuplewood	0.1.0	SQL databases in one file, with SQLite: tables, queries with values filled in safely, transactions and backups
+webnest	0.1.0	Web servers and JSON APIs as plain BASIC statements: routes, parameters, forms, cookies, redirects and files of a folder
