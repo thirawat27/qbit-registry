@@ -1,10 +1,24 @@
 {
   "name": "arcadebox",
-  "description": "2D games as plain BASIC statements: sprites, animation, maps, a camera, keys and game controllers, sounds, songs and saved scores",
+  "description": "2D games as plain BASIC statements: sprites, animation, maps, a camera, keys and game controllers, sounds, songs, a synthesizer, tracker tunes and saved scores",
   "license": "MIT",
   "homepage": "https://github.com/thirawat27/arcadebox",
   "repository": "https://github.com/thirawat27/arcadebox",
   "versions": [
+    {
+      "version": "0.3.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/arcadebox/releases/download/v0.3.0/arcadebox-0.3.0-any.zip",
+          "sha256": "2b30ae0b79893adc96a6663ee6160a2d18bfc134bfb6f17c6c80fa1742f0e087",
+          "size": 51617
+        }
+      }
+    },
     {
       "version": "0.2.0",
       "qbnex": ">=2.3.2",

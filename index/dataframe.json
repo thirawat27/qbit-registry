@@ -1,10 +1,39 @@
 {
   "name": "dataframe",
-  "description": "Tables of named columns (numbers or text), like a pandas DataFrame: CSV files, filters, sorting, groupby, merge, missing values",
+  "description": "Tables of named columns (numbers or text), like a pandas DataFrame: CSV and Excel files, filters, sorting, groupby, merge, missing values, charts as SVG and PNG",
   "license": "MIT",
   "homepage": "https://github.com/thirawat27/dataframe",
   "repository": "https://github.com/thirawat27/dataframe",
   "versions": [
+    {
+      "version": "0.2.0",
+      "qbnex": ">=2.3.0",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "linux-arm64": {
+          "url": "https://github.com/thirawat27/dataframe/releases/download/v0.2.0/dataframe-0.2.0-linux-arm64.zip",
+          "sha256": "7a017dbd5db792821b1a9e80d74ca08dab6213cbb7fedf05d844d5090f58e13a",
+          "size": 336400
+        },
+        "linux-x64": {
+          "url": "https://github.com/thirawat27/dataframe/releases/download/v0.2.0/dataframe-0.2.0-linux-x64.zip",
+          "sha256": "b805001e54d38d9c0a095a740c7229033065ba0534b8de8b0777cd188406c6a6",
+          "size": 354595
+        },
+        "macos-arm64": {
+          "url": "https://github.com/thirawat27/dataframe/releases/download/v0.2.0/dataframe-0.2.0-macos-arm64.zip",
+          "sha256": "4a5c2fda5dfc321f116e5464f50543f2f69f3bdd90d7200626d035a4c0209ff8",
+          "size": 315707
+        },
+        "windows-x64": {
+          "url": "https://github.com/thirawat27/dataframe/releases/download/v0.2.0/dataframe-0.2.0-windows-x64.zip",
+          "sha256": "a5159e59571ffe2704ecca5b1f8f2b381290f4e1117fe01b698079a223a97de3",
+          "size": 250272
+        }
+      }
+    },
     {
       "version": "0.1.2",
       "qbnex": ">=2.3.0",
