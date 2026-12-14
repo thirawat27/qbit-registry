@@ -1,0 +1,2 @@
+# QR codes (versions 1-40, levels L/M/Q/H) and EAN-13, EAN-8, UPC-A and Code 128 barcodes, on screen or as PNG and SVG
+thirawat27/codemark
