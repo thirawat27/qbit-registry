@@ -1,0 +1,23 @@
+{
+  "name": "codemark",
+  "description": "QR codes and barcodes as plain BASIC statements: QR (versions 1 to 40, levels L M Q H), EAN-13, EAN-8, UPC-A and Code 128, drawn on screen, as text, or saved as PNG and SVG",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/codemark",
+  "repository": "https://github.com/thirawat27/codemark",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/codemark/releases/download/v0.1.0/codemark-0.1.0-any.zip",
+          "sha256": "3c50bc7a99a040ca769c82e40f710b7b82721a6ca6aadd2e75d9a2a94faf2808",
+          "size": 16240
+        }
+      }
+    }
+  ]
+}

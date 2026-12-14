@@ -1,7 +1,10 @@
 arcadebox	0.2.0	2D games as plain BASIC statements: sprites, animation, maps, a camera, keys and game controllers, sounds, songs and saved scores
+clockwork	0.1.0	Jobs that run on a schedule as plain BASIC statements: intervals, times of day, weekdays, cron lines and one-time jobs, with the next run times and a clock of your own for tests
+codemark	0.1.0	QR codes and barcodes as plain BASIC statements: QR (versions 1 to 40, levels L M Q H), EAN-13, EAN-8, UPC-A and Code 128, drawn on screen, as text, or saved as PNG and SVG
 dataframe	0.1.2	Tables of named columns (numbers or text), like a pandas DataFrame: CSV files, filters, sorting, groupby, merge, missing values
 formkit	0.1.0	Windows with buttons, text boxes, lists, trees, tables, charts, menus, dialogs and animation, as plain BASIC statements
 mlkit	0.1.1	Tensors, neural networks, classic machine learning, ONNX, image processing and language models (local and online), with GPU compute
 qbtest	0.1.0	Unit tests for QBNex programs and packages as plain BASIC statements: checks for numbers, text, files and errors, a summary, exit codes for CI, and TAP output
 tuplewood	0.1.0	SQL databases in one file, with SQLite: tables, queries with values filled in safely, transactions and backups
+viewnest	0.1.0	Apps whose screen is a web page and whose logic is BASIC: buttons, inputs, choices, lists, tables, progress bars and messages that update live in the browser, on top of webnest
 webnest	0.1.0	Web servers and JSON APIs as plain BASIC statements: routes, parameters, forms, cookies, redirects and files of a folder

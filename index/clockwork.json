@@ -1,0 +1,23 @@
+{
+  "name": "clockwork",
+  "description": "Jobs that run on a schedule as plain BASIC statements: intervals, times of day, weekdays, cron lines and one-time jobs, with the next run times and a clock of your own for tests",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/clockwork",
+  "repository": "https://github.com/thirawat27/clockwork",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/clockwork/releases/download/v0.1.0/clockwork-0.1.0-any.zip",
+          "sha256": "13a04f16c3ae84bf3eb5be5e7ce82254a4036cbd227064685afe40ddfbf65880",
+          "size": 12174
+        }
+      }
+    }
+  ]
+}

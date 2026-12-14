@@ -1,0 +1,25 @@
+{
+  "name": "viewnest",
+  "description": "Apps whose screen is a web page and whose logic is BASIC: buttons, inputs, choices, lists, tables, progress bars and messages that update live in the browser, on top of webnest",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/viewnest",
+  "repository": "https://github.com/thirawat27/viewnest",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.3.2",
+      "abi": 1,
+      "dependencies": {
+        "webnest": "^0.1.0"
+      },
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/viewnest/releases/download/v0.1.0/viewnest-0.1.0-any.zip",
+          "sha256": "31fbc93b0d014e4736ba341d8b30e8c44cfb8a5f8deb5c0aa41eefc886fd3286",
+          "size": 16109
+        }
+      }
+    }
+  ]
+}
