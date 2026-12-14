@@ -1,0 +1,2 @@
+# Thai text and data: baht in words, Buddhist-era dates, Thai IDs, PromptPay QR payloads, display width and sorting
+thirawat27/siamtext
