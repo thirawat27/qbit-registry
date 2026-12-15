@@ -1,0 +1,2 @@
+# Discord bots on the gateway: commands, slash commands, embeds, buttons, reactions and webhooks
+thirawat27/discord.bas
