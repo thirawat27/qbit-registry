@@ -1,0 +1,23 @@
+{
+  "name": "discord",
+  "description": "Discord bots as plain BASIC statements: messages and slash commands from the gateway, prefix commands like !ping, replies, embeds, buttons, reactions, edits, direct messages and webhooks, with a record mode and a fake gateway for tests",
+  "license": "MIT",
+  "homepage": "https://github.com/thirawat27/discord.bas",
+  "repository": "https://github.com/thirawat27/discord.bas",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "qbnex": ">=2.4.1",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/discord.bas/releases/download/v0.1.0/discord-0.1.0-any.zip",
+          "sha256": "3f1de99d13f5980a16d5d1ae2d2487c978d53d92da933faffd351347da06a2a0",
+          "size": 23371
+        }
+      }
+    }
+  ]
+}
