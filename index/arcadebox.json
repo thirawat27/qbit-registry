@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/arcadebox",
   "versions": [
     {
+      "version": "0.4.0",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/arcadebox/releases/download/v0.4.0/arcadebox-0.4.0-any.zip",
+          "sha256": "17e250d29efbe60c78620d9bf5bd38c0274abc0936bf48a8e4a74efa386e269f",
+          "size": 55300
+        }
+      }
+    },
+    {
       "version": "0.3.0",
       "qbnex": ">=2.3.2",
       "abi": 1,

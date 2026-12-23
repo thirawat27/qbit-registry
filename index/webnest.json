@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/webnest",
   "versions": [
     {
+      "version": "0.2.1",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/webnest/releases/download/v0.2.1/webnest-0.2.1-any.zip",
+          "sha256": "65023fc8d3b629fb8761d009ccd74c34a7deb21f04ded62d450150377be97674",
+          "size": 51841
+        }
+      }
+    },
+    {
       "version": "0.2.0",
       "qbnex": ">=2.3.2",
       "abi": 1,

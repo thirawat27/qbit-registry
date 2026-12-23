@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/clockwork",
   "versions": [
     {
+      "version": "0.1.1",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/clockwork/releases/download/v0.1.1/clockwork-0.1.1-any.zip",
+          "sha256": "fdf1c9343740202ea0891867322151189934a74d0be0586da5f15a3b53cdb831",
+          "size": 13549
+        }
+      }
+    },
+    {
       "version": "0.1.0",
       "qbnex": ">=2.3.2",
       "abi": 1,

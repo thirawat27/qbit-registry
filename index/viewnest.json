@@ -6,6 +6,22 @@
   "repository": "https://github.com/thirawat27/viewnest",
   "versions": [
     {
+      "version": "0.3.0",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {
+        "webnest": "^0.2.0"
+      },
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/viewnest/releases/download/v0.3.0/viewnest-0.3.0-any.zip",
+          "sha256": "e4b8ae59d344ae19eba1116b62619c745ea43f39c6fe6ccf3919e01b98703dc6",
+          "size": 21077
+        }
+      }
+    },
+    {
       "version": "0.2.0",
       "qbnex": ">=2.3.2",
       "abi": 1,

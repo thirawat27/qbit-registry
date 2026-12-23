@@ -6,6 +6,22 @@
   "repository": "https://github.com/thirawat27/linebot.bas",
   "versions": [
     {
+      "version": "0.1.1",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {
+        "webnest": "^0.2.0"
+      },
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/linebot.bas/releases/download/v0.1.1/linebot-0.1.1-any.zip",
+          "sha256": "8895560b63070b817b8fb690049cd601b55ea07118926b3f9321e9e27097bf2f",
+          "size": 15284
+        }
+      }
+    },
+    {
       "version": "0.1.0",
       "qbnex": ">=2.3.2",
       "abi": 1,

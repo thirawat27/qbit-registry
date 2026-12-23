@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/qbtest",
   "versions": [
     {
+      "version": "0.1.1",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/qbtest/releases/download/v0.1.1/qbtest-0.1.1-any.zip",
+          "sha256": "23dbd7e66013c55bb4832d1e80131a5cb32e4c299efbc5fbdd151389e8a582f9",
+          "size": 11073
+        }
+      }
+    },
+    {
       "version": "0.1.0",
       "qbnex": ">=2.3.2",
       "abi": 1,

@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/glyphpad",
   "versions": [
     {
+      "version": "0.1.2",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/glyphpad/releases/download/v0.1.2/glyphpad-0.1.2-any.zip",
+          "sha256": "3ba2d4a2e26617f5a6bf5d7fd446df3d39346862c606d262b23c47a6fefeb075",
+          "size": 23899
+        }
+      }
+    },
+    {
       "version": "0.1.1",
       "qbnex": ">=2.3.2",
       "abi": 1,

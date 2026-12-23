@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/dataframe",
   "versions": [
     {
+      "version": "0.3.0",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/dataframe/releases/download/v0.3.0/dataframe-0.3.0-any.zip",
+          "sha256": "ea273aabf7abfaaaf58cb30c350fa3ffe0f5e1a25d434bfd76a13e5fa94d9e59",
+          "size": 68412
+        }
+      }
+    },
+    {
       "version": "0.2.0",
       "qbnex": ">=2.3.0",
       "abi": 1,

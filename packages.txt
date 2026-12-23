@@ -1,17 +1,17 @@
-arcadebox	0.3.0	2D games as plain BASIC statements: sprites, animation, maps, a camera, keys and game controllers, sounds, songs, a synthesizer, tracker tunes and saved scores
-clockwork	0.1.0	Jobs that run on a schedule as plain BASIC statements: intervals, times of day, weekdays, cron lines and one-time jobs, with the next run times and a clock of your own for tests
-codemark	0.1.0	QR codes and barcodes as plain BASIC statements: QR (versions 1 to 40, levels L M Q H), EAN-13, EAN-8, UPC-A and Code 128, drawn on screen, as text, or saved as PNG and SVG
-dataframe	0.2.0	Tables of named columns (numbers or text), like a pandas DataFrame: CSV and Excel files, filters, sorting, groupby, merge, missing values, charts as SVG and PNG
-discord	0.1.0	Discord bots as plain BASIC statements: messages and slash commands from the gateway, prefix commands like !ping, replies, embeds, buttons, reactions, edits, direct messages and webhooks, with a record mode and a fake gateway for tests
-formkit	0.1.0	Windows with buttons, text boxes, lists, trees, tables, charts, menus, dialogs and animation, as plain BASIC statements
-glyphpad	0.1.1	Text-mode programs as plain BASIC statements: menus, buttons, ticks, text boxes, lists, tables, progress bars, dialogs and a status bar, with the keyboard and the mouse
-linebot	0.1.0	LINE bots as plain BASIC statements: a webhook on webnest checked with X-Line-Signature, events in a loop, replies, push, multicast and broadcast of text, stickers, images, Flex messages and quick replies, with a record mode for tests
-lyricvox	0.1.0	A singing voice synthesizer: melodies with Thai or Japanese lyrics sung into WAV files by a formant voice of its own or by a voicebank you record, with a piano roll studio, a script format and project files
+arcadebox	0.4.0	2D games as plain BASIC statements: sprites, animation, maps, a camera, keys and game controllers, sounds, songs, a synthesizer, tracker tunes and saved scores
+clockwork	0.1.1	Jobs that run on a schedule as plain BASIC statements: intervals, times of day, weekdays, cron lines and one-time jobs, with the next run times and a clock of your own for tests
+codemark	0.1.1	QR codes and barcodes as plain BASIC statements: QR (versions 1 to 40, levels L M Q H), EAN-13, EAN-8, UPC-A and Code 128, drawn on screen, as text, or saved as PNG and SVG
+dataframe	0.3.0	Tables of named columns (numbers or text), like a pandas DataFrame: CSV and Excel files, filters, sorting, groupby, merge, missing values, charts as SVG and PNG
+discord	0.1.1	Discord bots as plain BASIC statements: messages and slash commands from the gateway, prefix commands like !ping, replies, embeds, buttons, reactions, edits, direct messages and webhooks, with a record mode and a fake gateway for tests
+formkit	0.1.1	Windows with buttons, text boxes, lists, trees, tables, charts, menus, dialogs and animation, as plain BASIC statements
+glyphpad	0.1.2	Text-mode programs as plain BASIC statements: menus, buttons, ticks, text boxes, lists, tables, progress bars, dialogs and a status bar, with the keyboard and the mouse
+linebot	0.1.1	LINE bots as plain BASIC statements: a webhook on webnest checked with X-Line-Signature, events in a loop, replies, push, multicast and broadcast of text, stickers, images, Flex messages and quick replies, with a record mode for tests
+lyricvox	0.2.0	A singing voice synthesizer: melodies with Thai or Japanese lyrics sung into WAV files by a formant voice of its own or by a voicebank you record, with a piano roll studio, a script format and project files
 mlkit	0.1.1	Tensors, neural networks, classic machine learning, ONNX, image processing and language models (local and online), with GPU compute
-pagecraft	0.1.0	PDF documents from BASIC: pages, the 14 standard fonts and embedded TrueType fonts with Thai, wrapped and aligned text, shapes, PNG and JPEG pictures, tables, headers and footers with page X of Y, and links
-qbtest	0.1.0	Unit tests for QBNex programs and packages as plain BASIC statements: checks for numbers, text, files and errors, a summary, exit codes for CI, and TAP output
-siamtext	0.1.0	Thai text and data as plain BASIC functions: baht in words, Buddhist-era dates, Thai ID and tax number checks, PromptPay QR payloads, Thai digits, phone numbers, display width and dictionary order
-telegram	0.1.0	Telegram bots as plain BASIC statements: commands, replies, photos, files, inline buttons and keyboards, button presses, edits and deletes, on the Bot API with long polling and a record mode for tests
-tuplewood	0.1.0	SQL databases in one file, with SQLite: tables, queries with values filled in safely, transactions and backups
-viewnest	0.2.0	Apps whose screen is a web page and whose logic is BASIC: buttons, inputs, choices, lists, tables, progress bars and messages that update live in the browser, on top of webnest
-webnest	0.2.0	Web servers, JSON APIs and WebSockets as plain BASIC statements: routes, forms, cookies, files, templates, Markdown, logins with sessions, password hashes, CSRF and JWT
+pagecraft	0.1.1	PDF documents from BASIC: pages, the 14 standard fonts and embedded TrueType fonts with Thai, wrapped and aligned text, shapes, PNG and JPEG pictures, tables, headers and footers with page X of Y, and links
+qbtest	0.1.1	Unit tests for QBNex programs and packages as plain BASIC statements: checks for numbers, text, files and errors, a summary, exit codes for CI, and TAP output
+siamtext	0.2.0	Thai text and data as plain BASIC functions: baht in words, Buddhist-era dates, Thai ID and tax number checks, PromptPay QR payloads, Thai digits, phone numbers, display width and dictionary order
+telegram	0.1.1	Telegram bots as plain BASIC statements: commands, replies, photos, files, inline buttons and keyboards, button presses, edits and deletes, on the Bot API with long polling and a record mode for tests
+tuplewood	0.1.1	SQL databases in one file, with SQLite: tables, queries with values filled in safely, transactions and backups
+viewnest	0.3.0	Apps whose screen is a web page and whose logic is BASIC: buttons, inputs, choices, lists, tables, progress bars and messages that update live in the browser, on top of webnest
+webnest	0.2.1	Web servers, JSON APIs and WebSockets as plain BASIC statements: routes, forms, cookies, files, templates, Markdown, logins with sessions, password hashes, CSRF and JWT

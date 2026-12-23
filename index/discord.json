@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/discord.bas",
   "versions": [
     {
+      "version": "0.1.1",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/discord.bas/releases/download/v0.1.1/discord-0.1.1-any.zip",
+          "sha256": "997501d298c8c06df782309317fd167718929249cf16fdb3a1fdfc5ec58d91eb",
+          "size": 26683
+        }
+      }
+    },
+    {
       "version": "0.1.0",
       "qbnex": ">=2.4.1",
       "abi": 1,

@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/telegram.bas",
   "versions": [
     {
+      "version": "0.1.1",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/telegram.bas/releases/download/v0.1.1/telegram-0.1.1-any.zip",
+          "sha256": "44d35069c2c409bba1de8851262376038079824784cf81098602ac86767276d5",
+          "size": 17545
+        }
+      }
+    },
+    {
       "version": "0.1.0",
       "qbnex": ">=2.3.2",
       "abi": 1,

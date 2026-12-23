@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/codemark",
   "versions": [
     {
+      "version": "0.1.1",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/codemark/releases/download/v0.1.1/codemark-0.1.1-any.zip",
+          "sha256": "1a1561d1dccdc5964749502aba6bbdc04cada525f886793a262f1d42277e4fd5",
+          "size": 17389
+        }
+      }
+    },
+    {
       "version": "0.1.0",
       "qbnex": ">=2.3.2",
       "abi": 1,

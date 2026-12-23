@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/formkit",
   "versions": [
     {
+      "version": "0.1.1",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/formkit/releases/download/v0.1.1/formkit-0.1.1-any.zip",
+          "sha256": "29db50cad8f1c2426e2ca9a02958011ef4926df73024073d28f064b94fbfa0fc",
+          "size": 73172
+        }
+      }
+    },
+    {
       "version": "0.1.0",
       "qbnex": ">=2.3.0",
       "abi": 1,

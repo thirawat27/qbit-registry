@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/pagecraft",
   "versions": [
     {
+      "version": "0.1.1",
+      "qbnex": ">=2.6.2",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/pagecraft/releases/download/v0.1.1/pagecraft-0.1.1-any.zip",
+          "sha256": "4c5dc94cb36fe15df65909e5281bb466b321646a6ba883cdaa96e189fbbe1f8e",
+          "size": 48707
+        }
+      }
+    },
+    {
       "version": "0.1.0",
       "qbnex": ">=2.3.2",
       "abi": 1,
