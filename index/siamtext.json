@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/siamtext",
   "versions": [
     {
+      "version": "1.0.0",
+      "qbnex": ">=2.7.0",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/siamtext/releases/download/v1.0.0/siamtext-1.0.0-any.zip",
+          "sha256": "a042b2f0f367708616747eb94421fb89b4b836573f1323dcf7ccaf85476ab213",
+          "size": 110731
+        }
+      }
+    },
+    {
       "version": "0.2.0",
       "qbnex": ">=2.6.2",
       "abi": 1,
