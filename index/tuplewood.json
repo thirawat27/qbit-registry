@@ -6,6 +6,47 @@
   "repository": "https://github.com/thirawat27/tuplewood",
   "versions": [
     {
+      "version": "1.0.0",
+      "qbnex": ">=2.7.0",
+      "abi": 1,
+      "dependencies": {
+        "dataframe": "^1.0.0"
+      },
+      "yanked": false,
+      "files": {
+        "linux-arm64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v1.0.0/tuplewood-1.0.0-linux-arm64.zip",
+          "sha256": "336c0de7585befbc00949f17ee1d5a6e693eeb46f3213512106239109072305d",
+          "size": 1376802
+        },
+        "linux-x64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v1.0.0/tuplewood-1.0.0-linux-x64.zip",
+          "sha256": "c11814deab7bb1628623f89dd80758baf8c9ef4f890df74e498902899de6207d",
+          "size": 1403361
+        },
+        "macos-arm64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v1.0.0/tuplewood-1.0.0-macos-arm64.zip",
+          "sha256": "4087e05e34ef53258d35b512d4e6d7dc79a7acd428a3065e8895735cc4995e52",
+          "size": 1269267
+        },
+        "macos-x64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v1.0.0/tuplewood-1.0.0-macos-x64.zip",
+          "sha256": "351d5349097df0ae88a31ef6d384546e6630619700b17a576349628797d92c34",
+          "size": 1334807
+        },
+        "windows-arm64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v1.0.0/tuplewood-1.0.0-windows-arm64.zip",
+          "sha256": "eedd4e7225ae3b8dec79b19b4327b4c0302c0c6c6d80c65a18041466a8ffea8a",
+          "size": 1127993
+        },
+        "windows-x64": {
+          "url": "https://github.com/thirawat27/tuplewood/releases/download/v1.0.0/tuplewood-1.0.0-windows-x64.zip",
+          "sha256": "9927a028d9995985d30d32a98b53ae6336d9df720adef73c913f97e1f15eabc4",
+          "size": 1286105
+        }
+      }
+    },
+    {
       "version": "0.1.1",
       "qbnex": ">=2.6.2",
       "abi": 1,

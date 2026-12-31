@@ -6,6 +6,35 @@
   "repository": "https://github.com/thirawat27/mlkit",
   "versions": [
     {
+      "version": "0.2.0",
+      "qbnex": ">=2.3.0",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "linux-arm64": {
+          "url": "https://github.com/thirawat27/mlkit/releases/download/v0.2.0/mlkit-0.2.0-linux-arm64.zip",
+          "sha256": "216de4b3d2c5a515356e1edba45609231e141f99b8b3e19111761f1ba3e88940",
+          "size": 4138314
+        },
+        "linux-x64": {
+          "url": "https://github.com/thirawat27/mlkit/releases/download/v0.2.0/mlkit-0.2.0-linux-x64.zip",
+          "sha256": "474aee3ccc75827809a96ff7004862388d2f7ea541a43976cd0e20877b27becf",
+          "size": 4399319
+        },
+        "macos-arm64": {
+          "url": "https://github.com/thirawat27/mlkit/releases/download/v0.2.0/mlkit-0.2.0-macos-arm64.zip",
+          "sha256": "4170b8a825c754206b3415b9c2c074b0b0ff58ddd86a885af3e983c830af9618",
+          "size": 3551351
+        },
+        "windows-x64": {
+          "url": "https://github.com/thirawat27/mlkit/releases/download/v0.2.0/mlkit-0.2.0-windows-x64.zip",
+          "sha256": "ac9dfd94bab87db189824bd18dbea3058954e9e42e638b03fd28f6cf8fbfd4a5",
+          "size": 4329448
+        }
+      }
+    },
+    {
       "version": "0.1.1",
       "qbnex": ">=2.3.0",
       "abi": 1,
