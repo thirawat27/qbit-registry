@@ -6,6 +6,20 @@
   "repository": "https://github.com/thirawat27/lyricvox",
   "versions": [
     {
+      "version": "1.0.0",
+      "qbnex": ">=2.7.0",
+      "abi": 1,
+      "dependencies": {},
+      "yanked": false,
+      "files": {
+        "any": {
+          "url": "https://github.com/thirawat27/lyricvox/releases/download/v1.0.0/lyricvox-1.0.0-any.zip",
+          "sha256": "099eda81ee77e43274d384c7b1622a76485ebf54c2d3e938cc78122a3a723ec7",
+          "size": 83705
+        }
+      }
+    },
+    {
       "version": "0.2.0",
       "qbnex": ">=2.6.2",
       "abi": 1,
